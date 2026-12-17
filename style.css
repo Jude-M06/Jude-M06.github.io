@@ -1086,3 +1086,407 @@ footer {
         transition: none;
     }
 }
+
+
+
+/* ================================
+   PROJECTS SECTION
+================================ */
+
+.projects-section {
+  padding: 110px 8%;
+  max-width: 1500px;
+  margin: 0 auto;
+}
+
+.section-heading {
+  max-width: 650px;
+  margin-bottom: 42px;
+}
+
+.section-eyebrow {
+  color: var(--accent, #48a7ff);
+  font-family: "Fira Code", monospace;
+  font-size: 0.78rem;
+  letter-spacing: 2px;
+  margin-bottom: 16px;
+}
+
+.section-heading h2 {
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  line-height: 1.1;
+  margin-bottom: 18px;
+}
+
+.section-intro {
+  color: #9baabd;
+  line-height: 1.8;
+}
+
+/* FILTERS */
+
+.project-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.filter-btn {
+  background: transparent;
+  border: 1px solid #26364b;
+  color: #aab8ca;
+  padding: 9px 17px;
+  border-radius: 30px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.85rem;
+  transition: 0.25s ease;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background: rgba(72, 167, 255, 0.12);
+  border-color: #48a7ff;
+  color: #70bdff;
+}
+
+/* BENTO GRID */
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  align-items: stretch;
+}
+
+.project-card {
+  min-width: 0;
+  background: #101827;
+  border: 1px solid #202d40;
+  border-radius: 18px;
+  overflow: hidden;
+  transition:
+    transform 0.35s ease,
+    border-color 0.35s ease,
+    box-shadow 0.35s ease,
+    opacity 0.25s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-7px);
+  border-color: rgba(72, 167, 255, 0.65);
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.25);
+}
+
+.project-card.hidden {
+  display: none;
+}
+
+/* FEATURED CARD */
+
+.project-featured {
+  grid-column: span 2;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.project-featured .project-visual {
+  min-height: 350px;
+  height: 100%;
+}
+
+.project-featured .project-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 40px;
+}
+
+/* VISUAL AREAS */
+
+.project-visual {
+  height: 220px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(circle at 50% 50%, #1b3655, #101827 75%);
+}
+
+.project-visual::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(72, 167, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(72, 167, 255, 0.045) 1px, transparent 1px);
+  background-size: 30px 30px;
+}
+
+.visual-label {
+  position: absolute;
+  bottom: 16px;
+  left: 20px;
+  z-index: 2;
+  color: #71869f;
+  font: 0.65rem "Fira Code", monospace;
+  letter-spacing: 1px;
+}
+
+/* CHAT VISUAL */
+
+.chat-visual {
+  background:
+    radial-gradient(circle, #173b5c 0%, #101827 70%);
+}
+
+.visual-orbit {
+  position: absolute;
+  width: 190px;
+  height: 190px;
+  border: 1px solid rgba(72, 167, 255, 0.35);
+  border-radius: 50%;
+}
+
+.orbit-one {
+  transform: rotateX(65deg);
+}
+
+.orbit-two {
+  transform: rotateY(65deg);
+}
+
+.chat-symbol {
+  z-index: 1;
+  font-size: 5rem;
+  color: #66e0c2;
+  text-shadow: 0 0 35px rgba(102, 224, 194, 0.5);
+  animation: symbol-pulse 3s ease-in-out infinite;
+}
+
+@keyframes symbol-pulse {
+  50% {
+    transform: scale(1.08);
+    text-shadow: 0 0 55px rgba(102, 224, 194, 0.75);
+  }
+}
+
+/* PASSWORD VISUAL */
+
+.password-visual {
+  background: linear-gradient(135deg, #142a3e, #101827);
+}
+
+.visual-code {
+  position: relative;
+  z-index: 1;
+  font: 0.9rem/2 "Fira Code", monospace;
+  color: #d7e5f5;
+}
+
+.code-highlight {
+  color: #66e0c2;
+}
+
+.code-muted {
+  color: #71869f;
+  font-size: 0.75rem;
+}
+
+/* GITHUB VISUAL */
+
+.github-visual {
+  background: linear-gradient(135deg, #182b40, #101827);
+}
+
+.clone-window {
+  position: relative;
+  z-index: 1;
+  border: 1px solid #344a61;
+  background: #0b111b;
+  padding: 22px 25px;
+  border-radius: 10px;
+  color: #d7e5f5;
+  font: 0.85rem "Fira Code", monospace;
+}
+
+.clone-window > span:first-child {
+  color: #66e0c2;
+}
+
+.clone-cursor {
+  color: #48a7ff;
+  animation: blink 1s steps(2) infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+/* SPACE VISUAL */
+
+.space-visual {
+  background: radial-gradient(circle, #1b3153, #101827 75%);
+}
+
+.planet {
+  position: absolute;
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #80b8e8, #274b79);
+  box-shadow: 0 0 35px rgba(72, 167, 255, 0.4);
+}
+
+.planet-orbit {
+  position: absolute;
+  width: 190px;
+  height: 75px;
+  border: 1px solid rgba(102, 224, 194, 0.5);
+  border-radius: 50%;
+  transform: rotate(-25deg);
+}
+
+/* DATA VISUAL */
+
+.data-visual {
+  background: radial-gradient(circle, #25314c, #101827 75%);
+}
+
+.data-stars {
+  position: absolute;
+  color: #66e0c2;
+  font-size: 2rem;
+  letter-spacing: 8px;
+}
+
+.data-orbit {
+  z-index: 1;
+  color: #d7e5f5;
+  font: 1rem "Fira Code", monospace;
+  letter-spacing: 3px;
+  text-shadow: 0 0 20px #48a7ff;
+}
+
+/* CARD CONTENT */
+
+.project-content {
+  padding: 25px;
+}
+
+.project-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+  color: #71869f;
+  font: 0.7rem "Fira Code", monospace;
+}
+
+.project-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.project-status > span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.status-completed > span {
+  background: #66e0c2;
+}
+
+.status-progress > span {
+  background: #48a7ff;
+}
+
+.status-planned > span {
+  background: #a78bfa;
+}
+
+.project-content h3 {
+  font-size: 1.3rem;
+  margin-bottom: 12px;
+  color: #e7edf7;
+}
+
+.project-content p {
+  color: #9baabd;
+  font-size: 0.9rem;
+  line-height: 1.75;
+  margin-bottom: 20px;
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.project-tags span {
+  padding: 6px 10px;
+  border: 1px solid #26364b;
+  border-radius: 5px;
+  color: #9baabd;
+  font: 0.68rem "Fira Code", monospace;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+  .project-featured {
+    grid-template-columns: 1fr;
+  }
+
+  .project-featured .project-visual {
+    min-height: 250px;
+  }
+
+  .project-featured .project-content {
+    padding: 25px;
+  }
+}
+
+@media (max-width: 600px) {
+  .projects-section {
+    padding: 80px 6%;
+  }
+
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-featured {
+    grid-column: span 1;
+  }
+
+  .project-visual {
+    height: 190px;
+  }
+
+  .project-content {
+    padding: 22px;
+  }
+
+  .filter-btn {
+    padding: 8px 12px;
+    font-size: 0.78rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .project-card,
+  .chat-symbol,
+  .clone-cursor {
+    animation: none;
+    transition: none;
+  }
+}

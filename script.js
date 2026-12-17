@@ -31,3 +31,31 @@ if (navToggle && navLinks) {
     });
 }
 
+
+
+// Project filtering
+const filterButtons = document.querySelectorAll(".filter-btn");
+const projectCards = document.querySelectorAll(".project-card");
+
+filterButtons.forEach(button => {
+  button.addEventListener("click", () => {
+    const selectedFilter = button.dataset.filter;
+
+    // Update active filter
+    filterButtons.forEach(btn => {
+      btn.classList.remove("active");
+    });
+
+    button.classList.add("active");
+
+    // Filter project cards
+    projectCards.forEach(card => {
+      const matches =
+        selectedFilter === "all" ||
+        card.dataset.status === selectedFilter;
+
+      card.classList.toggle("hidden", !matches);
+    });
+  });
+});
+

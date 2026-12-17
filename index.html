@@ -155,32 +155,194 @@
             </div>
         </section>
  
-        <section id="projects" class="alt">
-            <div class="section-inner">
-                <h2>Projects</h2>
-                <div class="cards">
-                    <div class="card">
-                        <h3>30 day Python challenge</h3>
-                        <p>This project contains 30 different projects, one for each day of a month. The purpose was to improve my Python programming skills through hands-on projects.</p>
-                        <a href="https://github.com/Jude-M06/30-day-python-challenge" target="_blank" rel="noopener noreferrer">GitHub repo</a>
-                        <div class="tags">
-                            <span class="tag">Python</span>
-                            <span class="tag">CLI</span>
-                        </div>
-                    </div>
-                    <div class="card">
-                        <h3>Python password analyser</h3>
-                        <p>A Python command-line tool that evaluates password strength based on length, character variety, common password matching, repeated/sequential character detection and Shannon entropy.</p>
-                        <a href="https://github.com/Jude-M06/Python-password-analyser" target="_blank" rel="noopener noreferrer">GitHub repo</a>
-                        <div class="tags">
-                            <span class="tag">Python</span>
-                            <span class="tag">CLI</span>
-                            <span class="tag">Security</span>
-                        </div>
-                    </div>
-                </div>
+        
+<section id="projects" class="projects-section">
+  <div class="section-heading">
+    <p class="section-eyebrow">02 / SELECTED WORK</p>
+    <h2>Projects & <span class="gradient-text">experiments.</span></h2>
+    <p class="section-intro">
+      A collection of things I've built, things I'm building,
+      and ideas I'm exploring.
+    </p>
+  </div>
+
+  <div class="project-filters" role="group" aria-label="Filter projects">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="completed">Completed</button>
+    <button class="filter-btn" data-filter="progress">In progress</button>
+    <button class="filter-btn" data-filter="planned">Planned</button>
+  </div>
+
+  <div class="project-grid">
+
+    <!-- FEATURED PROJECT -->
+    <article class="project-card project-featured"
+      data-status="progress">
+      <div class="project-visual chat-visual">
+        <div class="visual-orbit orbit-one"></div>
+        <div class="visual-orbit orbit-two"></div>
+        <div class="chat-symbol">⌘</div>
+        <span class="visual-label">PROJECT_01 / SECURE_COMMS</span>
+      </div>
+
+      <div class="project-content">
+        <div class="project-meta">
+          <span class="project-status status-progress">
+            <span></span> In development
+          </span>
+          <span>01 / 05</span>
+        </div>
+
+        <h3>Encrypted Chat Application</h3>
+        <p>
+          An exploration of secure communication and networked
+          applications. Currently developing the core messaging
+          functionality, with security features to follow.
+        </p>
+
+        <div class="project-tags">
+          <span>Python</span>
+          <span>Networking</span>
+          <span>Cryptography</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- PASSWORD ANALYSER -->
+        <article class="project-card" data-status="completed">
+        <div class="project-visual password-visual">
+            <div class="visual-code">
+            <span>password = </span>
+            <span class="code-highlight">analyse()</span>
+            <br>
+            <span class="code-muted">entropy: calculated</span>
+            <br>
+            <span class="code-muted">patterns: detected</span>
             </div>
-        </section>
+            <span class="visual-label">PROJECT_02 / PASSWORD_ANALYSIS</span>
+        </div>
+
+        <div class="project-content">
+            <div class="project-meta">
+            <span class="project-status status-completed">
+                <span></span> Completed
+            </span>
+            <span>02 / 05</span>
+            </div>
+
+            <h3>Python Password Analyser</h3>
+            <p>
+            A command-line tool that evaluates password strength
+            through character variety, common patterns, repetition
+            and Shannon entropy.
+            </p>
+
+            <div class="project-tags">
+            <span>Python</span>
+            <span>Security</span>
+            <span>CLI</span>
+            </div>
+        </div>
+        </article>
+
+        <!-- GITHUB CLONE BUTTON -->
+        <article class="project-card" data-status="completed">
+        <div class="project-visual github-visual">
+            <div class="clone-window">
+            <span>$</span> git clone
+            <span class="clone-cursor">_</span>
+            </div>
+            <span class="visual-label">PROJECT_03 / DEVELOPER_TOOL</span>
+        </div>
+
+        <div class="project-content">
+            <div class="project-meta">
+            <span class="project-status status-completed">
+                <span></span> Completed
+            </span>
+            <span>03 / 05</span>
+            </div>
+
+            <h3>One-Click GitHub Clone</h3>
+            <p>
+            A website feature that simplifies repository cloning,
+            allowing visitors to copy and execute the relevant
+            Git command with a single action.
+            </p>
+
+            <div class="project-tags">
+            <span>JavaScript</span>
+            <span>Git</span>
+            <span>Web Development</span>
+            </div>
+        </div>
+        </article>
+
+        <!-- ORBITAL SIMULATOR -->
+        <article class="project-card" data-status="planned">
+        <div class="project-visual space-visual">
+            <div class="planet planet-one"></div>
+            <div class="planet-orbit"></div>
+            <span class="visual-label">PROJECT_04 / ORBITAL_MECHANICS</span>
+        </div>
+
+        <div class="project-content">
+            <div class="project-meta">
+            <span class="project-status status-planned">
+                <span></span> Planned
+            </span>
+            <span>04 / 05</span>
+            </div>
+
+            <h3>Orbital Mechanics Simulator</h3>
+            <p>
+            A planned physics simulation exploring gravitational
+            interactions, orbital trajectories and the behaviour
+            of celestial bodies.
+            </p>
+
+            <div class="project-tags">
+            <span>Python</span>
+            <span>Physics</span>
+            <span>Simulation</span>
+            </div>
+        </div>
+        </article>
+
+        <!-- ASTRONOMICAL DATA -->
+        <article class="project-card" data-status="planned">
+        <div class="project-visual data-visual">
+            <div class="data-stars">✦　·　✧　·　✦</div>
+            <div class="data-orbit">ASTRO / DATA</div>
+            <span class="visual-label">PROJECT_05 / SPACE_DATA</span>
+        </div>
+
+        <div class="project-content">
+            <div class="project-meta">
+            <span class="project-status status-planned">
+                <span></span> Planned
+            </span>
+            <span>05 / 05</span>
+            </div>
+
+            <h3>Astronomical Data Explorer</h3>
+            <p>
+            A planned data exploration project using astronomical
+            datasets and APIs to investigate and visualise
+            information about the universe.
+            </p>
+
+            <div class="project-tags">
+            <span>Python</span>
+            <span>APIs</span>
+            <span>Data Visualisation</span>
+            </div>
+        </div>
+        </article>
+
+    </div>
+    </section>
+
  
         <section id="experience">
             <div class="section-inner">
