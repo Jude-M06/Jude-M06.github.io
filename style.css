@@ -862,56 +862,96 @@ footer {
    RESPONSIVE
 ========================================== */
 
+
+/* ==========================================
+   RESPONSIVE TABLET
+========================================== */
+
 @media (max-width: 850px) {
+    .hero {
+        padding-left: 28px;
+        padding-right: 28px;
+    }
+
     .hero-inner {
-        grid-template-columns: 1fr;
-        gap: 55px;
+        width: 100%;
         max-width: 650px;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 48px;
+    }
+
+    .hero-text {
+        min-width: 0;
     }
 
     .hero h1 {
-        font-size: clamp(3.5rem, 12vw, 5.5rem);
+        font-size: clamp(3.5rem, 11vw, 5.5rem);
     }
 
     .profile-panel {
-        max-width: 550px;
         width: 100%;
+        max-width: 550px;
+        min-width: 0;
     }
 }
 
+/* ==========================================
+   RESPONSIVE MOBILE
+========================================== */
+
 @media (max-width: 600px) {
+
+    /* Navigation */
+
     .site-nav {
+        height: 68px;
         padding: 0 20px;
     }
 
     .nav-toggle {
         display: flex;
         flex-direction: column;
+        justify-content: center;
+        align-items: center;
         gap: 6px;
 
-        background: none;
-        border: none;
-        cursor: pointer;
+        width: 42px;
+        height: 42px;
+
+        background: transparent;
+        border: 1px solid var(--border);
+        border-radius: 7px;
     }
 
     .nav-toggle span {
-        width: 24px;
+        display: block;
+        width: 19px;
         height: 2px;
         background: var(--text-strong);
+        transition: transform 0.2s ease;
+    }
+
+    .nav-toggle[aria-expanded="true"] span:first-child {
+        transform: translateY(4px) rotate(45deg);
+    }
+
+    .nav-toggle[aria-expanded="true"] span:last-child {
+        transform: translateY(-4px) rotate(-45deg);
     }
 
     .site-nav .nav-links {
         display: none;
+
         position: absolute;
-        top: var(--nav-height);
+        top: 68px;
         left: 0;
         right: 0;
+
+        padding: 12px 24px 20px;
 
         flex-direction: column;
         align-items: stretch;
         gap: 0;
-
-        padding: 12px 20px;
 
         background: #101827;
         border-bottom: 1px solid var(--border);
@@ -921,31 +961,117 @@ footer {
         display: flex;
     }
 
-    .site-nav .nav-links a {
-        display: block;
-        padding: 13px 0;
+    .site-nav .nav-links li {
+        width: 100%;
     }
 
+    .site-nav .nav-links a {
+        display: block;
+        padding: 14px 0;
+    }
+
+    /* Hero */
+
     .hero {
-        padding: 125px 22px 100px;
+        min-height: auto;
+        padding: 125px 22px 90px;
+    }
+
+    .hero-inner {
+        width: 100%;
+        max-width: 100%;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 45px;
     }
 
     .hero h1 {
-        font-size: clamp(3rem, 15vw, 4.5rem);
+        font-size: clamp(3rem, 13vw, 4.5rem);
+        line-height: 1.05;
+    }
+
+    .hero-eyebrow {
+        font-size: 0.65rem;
+        flex-wrap: wrap;
     }
 
     .hero-tagline {
-        font-size: 0.98rem;
+        font-size: 0.95rem;
+    }
+
+    .hero-btns {
+        gap: 10px;
+    }
+
+    .hero .btn {
+        padding: 12px 15px;
+        font-size: 0.78rem;
+    }
+
+    .hero-socials {
+        margin-top: 28px;
+    }
+
+    /* Profile panel */
+
+    .profile-panel {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
     }
 
     .panel-body {
-        padding: 22px;
+        padding: 20px;
     }
 
     .profile-data > div {
-        grid-template-columns: 95px 1fr;
+        grid-template-columns: 90px minmax(0, 1fr);
+        gap: 8px;
+    }
+
+    .profile-data p {
+        font-size: 0.7rem;
+        overflow-wrap: anywhere;
+    }
+
+    .terminal-footer {
+        font-size: 0.62rem;
+    }
+
+    /* Bottom scroll indicator */
+
+    .hero-bottom {
+        display: none;
     }
 }
+
+/* ==========================================
+   VERY SMALL SCREENS
+========================================== */
+
+@media (max-width: 360px) {
+    .hero {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .hero h1 {
+        font-size: 2.8rem;
+    }
+
+    .hero-btns {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero .btn {
+        text-align: center;
+    }
+
+    .profile-data > div {
+        grid-template-columns: 78px minmax(0, 1fr);
+    }
+}
+
 
 /* ==========================================
    ACCESSIBILITY
